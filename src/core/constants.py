@@ -1,0 +1,8 @@
+BOARD_SIZE = 101
+EMPTY = 0
+BLACK = 1
+WHITE = 2
+PASS = -1
+
+PLAYER_NAMES = {BLACK: 'Black', WHITE: 'White'}
+STONE_CHARS = {EMPTY: '.', BLACK: 'X', WHITE: 'O'}
